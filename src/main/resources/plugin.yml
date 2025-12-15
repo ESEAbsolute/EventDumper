@@ -1,0 +1,16 @@
+name: EventDumper
+version: '1.0.0'
+main: icu.eseabs0.eventdumper.EventDumper
+api-version: '1.21'
+prefix: [ EventDumper ]
+load: STARTUP
+authors: [ ESEAbsolute ]
+folia-supported: true
+commands:
+  dumpevent:
+    description: Dump event listeners
+    usage: /dumpevent <event>
+permissions:
+  eventdumper.dump:
+    description: Allows using /dumpevent command
+    default: op
